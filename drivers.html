@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cybercab: For drivers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">Cybercab</a><a href="drivers.html">Drivers</a><a href="support.html">Support</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
+<h1>For drivers</h1>
+<p class="lead">How to start driving with Cybercab, and how you get paid. Setting up takes about 20 minutes, once.</p>
+
+<h2>How it works</h2>
+<p>Cybercab is free for drivers and takes no fee. You sell each ride yourself, through your own taxi firm: the rider pays your firm directly, by card, through your own Stripe account. The money never passes through the app or its maker. Your firm is on the rider's receipt and bank statement, the faktura comes from your Stripe account, and refunds, disputes, moms and bookkeeping are yours, as for any other ride you drive.</p>
+
+<h2>What you need</h2>
+<ul>
+<li>Your own taxitrafiktillstånd and taxiförarlegitimation</li>
+<li>A car registered for taxi, with a taximeter</li>
+<li>F-skatt and momsregistrering for your firm (enskild firma or company)</li>
+<li>Your firm's bank account, and an e-mail address for your firm</li>
+<li>An iPhone with the Cybercab Driver app</li>
+</ul>
+
+<h2>1. Your driver account</h2>
+<p>Open the Cybercab Driver app and create your account. In the menu, choose the car category that matches your car.</p>
+
+<h2>2. Connect Stripe (in the app)</h2>
+<p>Menu, Payouts, Connect Stripe. Stripe opens and creates <strong>your own</strong> Stripe account. Use your firm's e-mail address, never one shared with someone else. Stripe asks:</p>
+<ul>
+<li><strong>Your details:</strong> name, date of birth, home address and phone, as on your ID</li>
+<li><strong>Business type:</strong> individual or sole trader for an enskild firma, otherwise company</li>
+<li><strong>VAT number:</strong> your momsregistreringsnummer (SE, then the organisationsnummer, then 01)</li>
+<li><strong>Website:</strong> your firm's own website or social page. If you have none, you may use <code>https://vzooot.github.io/cybercab-site/</code></li>
+<li><strong>Description:</strong> for example "Licensed taxi service in Stockholm. Customers book rides at a fixed price in the Cybercab app; the saved card is charged when the ride is completed."</li>
+<li><strong>Statement descriptor:</strong> your firm's name in capitals, as riders will see it on their bank statement</li>
+<li><strong>Bank account:</strong> your firm's IBAN. Payout schedule: automatic, every day</li>
+<li><strong>Two-step sign-in:</strong> a passkey, or codes by SMS</li>
+<li><strong>Fraud protection:</strong> "Lite (included)" is enough. Tax calculation and climate contributions: not needed</li>
+</ul>
+<p>Stripe may ask for a photo of your ID. When Stripe is done, it returns to the app, and the Payouts screen shows your account as ready. Only then can you go online.</p>
+
+<h2>3. Finish your Stripe settings</h2>
+<p>Sign in at <a href="https://dashboard.stripe.com">dashboard.stripe.com</a> with your firm's e-mail. These make your faktura complete:</p>
+<ul>
+<li><strong>Settings, Business, Business details, Public details:</strong> legal business name (for an enskild firma, your own name, as registered for moms), trading name (your firm's name), support e-mail, and your firm's address</li>
+<li><strong>Settings, Billing, Invoices, Invoice tax information:</strong> add your momsnummer as "SE VAT" and choose "Add to defaults", so it is printed on every faktura</li>
+<li><strong>Optional, same page:</strong> an invoice prefix of your own (for example your firm's initials), and your logo under Branding</li>
+<li><strong>Verify your e-mail address</strong> when Stripe asks</li>
+</ul>
+
+<h2>Driving</h2>
+<ul>
+<li>Go online in the app to receive ride offers. Accept, drive to the pickup, start the ride, and complete it at the destination.</li>
+<li>Navigation opens in the Pozee app. Without Pozee, the app lets you choose another navigation app.</li>
+<li>The price is fixed when the rider books. Run the taximeter as the law requires; the rider pays the fixed price in the app, not in the car.</li>
+</ul>
+
+<h2>Getting paid</h2>
+<ul>
+<li>When you accept, the fixed price is reserved on the rider's card. When you complete the ride, it is charged to your Stripe account.</li>
+<li>Stripe pays your balance out to your bank account automatically, a few business days after the ride.</li>
+<li>For each paid ride, your Stripe account issues a faktura to the rider: "Transporttjänster", 6% moms included, marked paid, with your firm's details. The rider gets it by e-mail and in the app.</li>
+<li>Stripe charges you its own fees: card processing for each payment, and a small fee per faktura (Stripe Invoicing). See Stripe's price list. Cybercab charges nothing.</li>
+<li>Refunds and disputes are handled in your Stripe dashboard, under Payments.</li>
+<li>For your bookkeeping, export payments, payouts and fakturor from your Stripe dashboard (Reporting).</li>
+</ul>
+
+<h2>Questions</h2>
+<p>Open an issue on this site's page on GitHub: <a href="https://github.com/vzooot/cybercab-site/issues">github.com/vzooot/cybercab-site/issues</a>. It is public, so leave out personal numbers, account numbers and addresses.</p>
+
+<footer>Cybercab is an independent app. Rides are sold and carried out by licensed taxi drivers, each through their own taxi firm, not by the app or its maker.</footer>
+</main>
+</body>
+</html>
